@@ -1,5 +1,5 @@
-.head-section {
-  display: flex;
+div.head-section {
+display: flex;
 }
 
 .my-img {
@@ -8,10 +8,51 @@
 
 }
 
-.social-media-buttons {
+
+
+.fb-logo {
+  width: 50px;
+}
+
+
+.git-logo {
+  width: 68px;
+  margin-top: -9px;
+}
+
+.linkdin-logo {
+  width: 64px;
+}
+
+
+
+div .head-social-buttons {
   display: flex;
+  justify-content: left;
 }
 
 body {
   background-color: beige;
+
+}
+div .head-section-buttons {
+  background-color: darkslategray;
+  color: white;
+  border-radius: 3px;
+  border: 0;
+  margin: 1px;
+  cursor: pointer;
+  transition: 0.2s;
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3)
+  
+
+  
+}
+
+.head-section-buttons:hover {
+  opacity: 0.8;
+}
+
+.head-section-buttons:active {
+  opacity: 0.5;
 }
